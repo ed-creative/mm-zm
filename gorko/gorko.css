@@ -22,8 +22,11 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .who{position:absolute;z-index:3;left:0;right:0;top:max(3.2svh,16px);text-align:center;font-size:clamp(30px,8.4vw,54px)}
 .logo{position:absolute;z-index:3;left:50%;top:9svh;width:min(97vw,96svh);transform:translateX(-50%) rotate(-3deg)}
 .para{position:absolute;z-index:2;left:50%;bottom:-3svh;height:66svh;width:auto;max-width:none;transform:translateX(-52%)}
-.go{position:absolute;z-index:4;left:50%;bottom:max(5svh,24px);transform:translateX(-50%);display:flex;align-items:center;gap:14px;white-space:nowrap;background:var(--red);border:4px solid var(--gold);box-shadow:0 0 0 4px #fff,0 9px 0 4px var(--deep);font-size:23px;font-weight:600;padding:14px 24px;min-height:62px}
+.go{position:absolute;z-index:4;left:50%;bottom:calc(max(1.6svh,8px) + 66px);transform:translateX(-50%);display:flex;align-items:center;gap:14px;white-space:nowrap;background:var(--red);border:4px solid var(--gold);box-shadow:0 0 0 4px #fff,0 9px 0 4px var(--deep);font-size:clamp(20px,5.8vw,23px);font-weight:600;padding:14px 22px;min-height:62px}
 .go:hover{background:#ef1b30}.go:active{transform:translate(-50%,7px);box-shadow:0 0 0 4px #fff,0 2px 0 4px var(--deep)}
+.tuda{position:absolute;z-index:4;left:0;right:0;bottom:max(1.6svh,8px);display:flex;justify-content:center;gap:12px;animation:show .2s 2.2s both}
+.tuda a{background:#000;border:2px solid var(--gold);color:#fff;font-size:19px;padding:8px 17px;min-height:46px;text-decoration:none}
+.tuda a:hover{background:var(--red)}
 .go i{border:12px solid transparent;border-left:20px solid var(--gold);border-right:0;flex:none}
 /* сначала всё прилично */
 .intro{position:absolute;inset:0;z-index:9;background:#f6e08a;color:#1f3a22;pointer-events:none;animation:slap .42s 1.35s cubic-bezier(.6,0,1,.6) both}
@@ -108,7 +111,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
  .para{left:auto;right:1vw;bottom:-7svh;height:102svh;animation-name:popd}
  @keyframes popd{from{transform:translateY(100%)}to{transform:none}}
  .poster::after{height:26%}
- .go{left:8vw;transform:none;bottom:9svh;font-size:clamp(22px,1.9vw,34px);padding:16px 30px}
+ .tuda{left:8vw;right:auto;bottom:4svh}.tuda a{font-size:clamp(21px,1.5vw,28px)}
+ .go{left:8vw;transform:none;bottom:calc(4svh + 78px);font-size:clamp(22px,1.9vw,34px);padding:16px 30px}
  .go:active{transform:translateY(7px)}
  .intro{display:grid;grid-template-columns:1fr 1fr}.intro p{position:static;color:inherit;font-size:10vw;padding:3.4vw}
  .film{background:#000}

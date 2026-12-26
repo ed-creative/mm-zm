@@ -169,7 +169,7 @@ page=f'''<!DOCTYPE html>
   <a class="up" href="#top">Наверх, в начало дня</a>
 </section>
 </main>
-<div class="mode" role="group" aria-label="Как смотреть этот день"><button data-set="journal" aria-pressed="true">Журнал</button><button data-set="cam" aria-pressed="false"><i class="rec"></i>Хендикам</button></div>
+<div class="mode" role="group" aria-label="Как смотреть этот день"><button data-set="journal" aria-pressed="true">Журнал</button><button data-set="cam" aria-pressed="false"><i class="rec"></i>Хендикам</button><a href="gorko/">Горько!</a></div>
 <canvas id="noise" aria-hidden="true"></canvas>
 <dialog id="player" aria-label="Хендикам"><div class="pl"><div class="pl-v"></div><div class="pl-s"><div class="pl-h"><h2>Хендикам</h2><button class="btn" data-close autofocus>Закрыть</button></div><ol class="chap">{chap()}</ol></div></div></dialog>
 <dialog id="box" aria-label="Фото"><img alt=""><button class="bx prev" aria-label="Предыдущее фото"></button><button class="bx next" aria-label="Следующее фото"></button><button class="btn" data-close autofocus>Закрыть</button></dialog>

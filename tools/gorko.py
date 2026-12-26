@@ -40,6 +40,7 @@ page=f'''<!DOCTYPE html>
     <h1 class="logo">{svg['gorko']}</h1>
     <img class="para" src="img/para.webp" width="1240" height="1430" alt="Замира и Максим стоят, держась за руки, с каменными лицами">
     <button class="go" id="go"><i></i>Смотреть фильм, 2 минуты</button>
+    <nav class="tuda" aria-label="Другие версии"><a href="../">Журнал</a><a href="../#hendikam">Хендикам</a></nav>
   </div>
   <div class="intro" id="intro" aria-hidden="true"><img src="../img/bw-234-960.webp" alt=""><p>Замира<br>и Максим</p></div>
   <div class="film" id="film" hidden>
