@@ -47,6 +47,7 @@ function fit(i){if(!i.naturalWidth)return;const [x,y,z]=i.dataset.f.split(',').m
 addEventListener('resize',()=>im.forEach(fit));
 new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){load();o.disconnect()}},{rootMargin:'100% 0px'}).observe(gor);
 im[0].classList.add('a');
+new IntersectionObserver(e=>{const z=$('.ezdit');z&&z.classList.toggle('up',e[0].isIntersecting)},{threshold:.45}).observe(gor);
 function step(){im.forEach(i=>i.classList.remove('a'));const i=im[n%im.length];void i.offsetWidth;i.classList.add('a');n++;cnt.textContent=word(n);cnt.style.fontSize=word(n).length>7?'min(15.5vw,170px)':'';bam(cnt);navigator.vibrate&&navigator.vibrate(35)}
 function down(){if(tm)return;load();n=0;gor.classList.add('hold');hint.textContent='Ещё, ещё!';kr.currentTime=0;kr.volume=1;kr.play().catch(()=>{});step();tm=setInterval(step,900)}
 function up(){if(!tm)return;clearInterval(tm);tm=0;gor.classList.remove('hold');kr.pause();cnt.textContent='';best=Math.max(best,n);hint.textContent=`Целовались ${sec(n)}. `+(n<best?`Рекорд: ${best}`:'Можно дольше')}

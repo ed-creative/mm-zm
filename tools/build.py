@@ -169,11 +169,12 @@ page=f'''<!DOCTYPE html>
   <a class="up" href="#top">Наверх, в начало дня</a>
 </section>
 </main>
-<div class="mode" role="group" aria-label="Как смотреть этот день"><button data-set="journal" aria-pressed="true">Журнал</button><button data-set="cam" aria-pressed="false"><i class="rec"></i>Хендикам</button><a href="gorko/">Горько!</a></div>
+<div class="mode" role="group" aria-label="Как смотреть этот день"><button data-set="journal" aria-pressed="true">Журнал</button><button data-set="cam" aria-pressed="false"><i class="rec"></i>Хендикам</button></div>
+<a class="ezdit" href="gorko/" aria-label="Горько! Перейти к фильму"><span><img src="gorko/img/gorko.svg" alt="" width="1200" height="560"></span></a>
 <canvas id="noise" aria-hidden="true"></canvas>
 <dialog id="player" aria-label="Хендикам"><div class="pl"><div class="pl-v"></div><div class="pl-s"><div class="pl-h"><h2>Хендикам</h2><button class="btn" data-close autofocus>Закрыть</button></div><ol class="chap">{chap()}</ol></div></div></dialog>
 <dialog id="box" aria-label="Фото"><img alt=""><button class="bx prev" aria-label="Предыдущее фото"></button><button class="bx next" aria-label="Следующее фото"></button><button class="btn" data-close autofocus>Закрыть</button></dialog>
-<script src="app.js"></script>
+<script src="app.js"></script><script src="ezdit.js"></script>
 </body></html>'''
 open(R+'index.html','w').write(page)
 used={i for i in SZ if f'img/{i}-' in page}; print('photos',len(used),'unused',sorted(set(SZ)-used)); print(len(page)//1024,'KB')

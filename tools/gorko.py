@@ -64,6 +64,7 @@ page=f'''<!DOCTYPE html>
 <section class="cast"><h2>В ролях</h2><ul>{''.join(f'<li class="{i}"><button data-at="{ft(t)}" aria-label="{n}: посмотреть сцену"><img src="img/{i}.webp" width="{w}" height="{h}" alt="" loading="lazy"></button><h3>{n}</h3><p>«{q}»</p></li>' for i,n,q,t,w,h in cast)}</ul></section>
 <section class="end"><img src="img/bukety.webp" alt="Максим уходит в ночь с двумя букетами на плече" width="1280" height="720" loading="lazy"><div><h2>«Я не хочу заканчивать этот праздник»</h2><ul><li><a href="https://rutube.ru/video/private/fa7cb45b9ccdff74c8589f5f141e2adf/?p=OhmMfdLBTjaQGvSUks1uIg" target="_blank" rel="noopener">Весь хендикам, 4 часа 24 минуты</a></li><li><a href="../">Та же свадьба, но в журнале</a></li></ul></div></section>
 </main>
+<a class="ezdit" href="../" aria-label="Перейти в журнал"><span>Журнал</span></a>
 <audio id="krik" src="krik.m4a" loop preload="none"></audio>
-<script>window.F={data};window.CARDS={json.dumps({'gorko':svg['gorko'].replace('gorkop','c1p').replace('gorkog','c1g'),'gorkoq':svg['gorkoq'],'konec':svg['konec']},ensure_ascii=False)}</script><script src="gorko.js"></script></body></html>'''
+<script>window.F={data};window.CARDS={json.dumps({'gorko':svg['gorko'].replace('gorkop','c1p').replace('gorkog','c1g'),'gorkoq':svg['gorkoq'],'konec':svg['konec']},ensure_ascii=False)}</script><script src="gorko.js"></script><script src="../ezdit.js"></script></body></html>'''
 open(R+'index.html','w').write(page); print(len(page)//1024,'KB',len(T),'реплик')
