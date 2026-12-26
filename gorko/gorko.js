@@ -7,7 +7,7 @@ const at=(a,t)=>a.find(x=>t>=x[0]&&t<x[1]);
 const bam=e=>{e.classList.remove('in');void e.offsetWidth;e.classList.add('in')};
 function draw(){
   const t=v.currentTime,s=at(F.sub,t),n=at(F.name,t),c=at(F.card,t);
-  const sx=s?s[2]:'';if(sx!==ls){ls=sx;sub.innerHTML='';if(sx){const e=D.createElement('span');e.textContent=sx;sub.append(e)}}
+  const sx=s?s[2]:'';if(sx!==ls){ls=sx;sub.innerHTML='';if(sx){const e=D.createElement('span');sx.split(' ').forEach((w,i)=>{if(i)e.append(' ');if(w.includes('-')){const n=D.createElement('i');n.textContent=w;e.append(n)}else e.append(w)});sub.append(e)}}
   const nx=n?n[2]:'';if(nx!==ln){nm.textContent=ln=nx;nx?bam(nm):nm.classList.remove('in')}
   if(c!==lc){lc=c;film.classList.toggle('carded',!!c);if(c){card.innerHTML=(c[3]?`<b>${c[3]}</b>`:'')+CARDS[c[2]]+(c[4]?`<b>${c[4]}</b>`:'');bam(card)}else{card.classList.remove('in');card.innerHTML=''}}
   let k=0;while(k<F.pos.length-1&&F.pos[k+1][0]<=t+.02)k++;

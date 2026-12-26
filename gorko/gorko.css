@@ -42,6 +42,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .film video{position:absolute;left:0;right:0;top:50%;width:100%;aspect-ratio:1;transform:translateY(-58%);object-fit:cover;object-position:50% 50%;background:#000;border-block:7px solid var(--gold);box-shadow:0 0 0 7px var(--deep)}
 .stamp{position:absolute;z-index:2;right:16px;top:calc(50% + 50vw - 8vw*1.0 - 46px);font:600 25px/1 Osd,monospace;color:#ff8a3c;text-shadow:0 0 3px #000,0 0 2px #000}
 .sub{position:absolute;z-index:3;left:14px;right:14px;top:calc(50% + 50vw - 8vw + 22px);text-align:center;font-weight:600;font-size:clamp(27px,8vw,38px);line-height:1.16;color:#ffe44d;paint-order:stroke fill;-webkit-text-stroke:.2em #000;text-wrap:balance}
+.sub i{font-style:normal;white-space:nowrap}
 .sub span{display:inline-block;background:#000;padding:.16em .42em .22em}
 .carded .hop::after,.carded .stamp{visibility:hidden}
 .name{position:absolute;z-index:3;left:0;right:0;bottom:calc(50% + 50vw + 8vw - 26px);text-align:center;font-size:clamp(48px,15vw,120px);rotate:-4deg}
